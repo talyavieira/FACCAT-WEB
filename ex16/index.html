@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 16 — Custo das Maçãs</title>
+  <link rel="stylesheet" href="../style-base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="ex-badge"><span class="dot"></span> exercício 16</div>
+    <h1>Custo das Maçãs</h1>
+    <p class="subtitle">preço muda com a quantidade</p>
+
+    <div class="card">
+      <div class="info-box">
+        menos de 12 unidades → R$ 1,30 cada<br>
+        12 ou mais (1 dúzia+) → R$ 1,00 cada<br>
+        total = quantidade × preço
+      </div>
+      <div class="field-group">
+        <label>Quantidade de maçãs</label>
+        <input type="number" id="qtd" placeholder="Ex: 5 ou 12" min="1" />
+      </div>
+      <button class="btn" onclick="calcular()">Calcular</button>
+      <div class="result" id="result">
+        <div class="result-line">quantidade → <span id="r-qtd"></span></div>
+        <div class="result-line">faixa de preço → <span id="r-faixa" class="yellow"></span></div>
+        <div class="result-line">preço unitário → <span id="r-preco" class="yellow"></span></div>
+        <div class="result-line">custo total → <span id="r-total"></span></div>
+      </div>
+    </div>
+    <div class="back-link"><a href="../index.html">← voltar ao índice</a></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

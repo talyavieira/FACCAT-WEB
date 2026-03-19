@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 14 — Maior que 10?</title>
+  <link rel="stylesheet" href="../style-base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="ex-badge"><span class="dot"></span> exercício 14</div>
+    <h1>É maior que 10?</h1>
+    <p class="subtitle">primeira estrutura de decisão</p>
+
+    <div class="card">
+      <div class="info-box">
+        se (valor &gt; 10) → "É MAIOR QUE 10!"<br>
+        senão → "NÃO É MAIOR QUE 10!"<br>
+        ⚠ O número 10 NÃO é maior que 10!
+      </div>
+      <div class="field-group">
+        <label>Digite um valor</label>
+        <input type="number" id="valor" placeholder="Ex: 15" step="any" />
+      </div>
+      <button class="btn" onclick="calcular()">Verificar</button>
+      <div class="result" id="result">
+        <div class="result-line">valor → <span id="r-val"></span></div>
+        <div class="result-line">condição (valor &gt; 10) → <span id="r-cond"></span></div>
+        <div class="result-line">resultado → <span id="r-res"></span></div>
+      </div>
+    </div>
+    <div class="back-link"><a href="../index.html">← voltar ao índice</a></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

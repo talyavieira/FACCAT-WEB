@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 08 — Percentual de Votos</title>
+  <link rel="stylesheet" href="../style-base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="ex-badge"><span class="dot"></span> exercício 08</div>
+    <h1>Percentual de Votos</h1>
+    <p class="subtitle">quanto representa cada tipo?</p>
+
+    <div class="card">
+      <div class="info-box">
+        percentual = (quantidade ÷ total) × 100
+      </div>
+      <div class="field-group">
+        <label>Total de eleitores</label>
+        <input type="number" id="total" placeholder="Ex: 1000" min="1" />
+      </div>
+      <div class="field-group">
+        <label>Votos brancos</label>
+        <input type="number" id="brancos" placeholder="Ex: 100" min="0" />
+      </div>
+      <div class="field-group">
+        <label>Votos nulos</label>
+        <input type="number" id="nulos" placeholder="Ex: 50" min="0" />
+      </div>
+      <div class="field-group">
+        <label>Votos válidos</label>
+        <input type="number" id="validos" placeholder="Ex: 850" min="0" />
+      </div>
+      <button class="btn" onclick="calcular()">Calcular</button>
+      <div class="result" id="result">
+        <div class="result-line">brancos → <span id="r-b"></span></div>
+        <div class="result-line">nulos → <span id="r-n"></span></div>
+        <div class="result-line">válidos → <span id="r-v"></span></div>
+      </div>
+    </div>
+    <div class="back-link"><a href="../index.html">← voltar ao índice</a></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

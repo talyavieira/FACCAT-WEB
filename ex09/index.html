@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 09 — Reajuste de Salário</title>
+  <link rel="stylesheet" href="../style-base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="ex-badge"><span class="dot"></span> exercício 09</div>
+    <h1>Reajuste de Salário</h1>
+    <p class="subtitle">calculando o novo salário</p>
+
+    <div class="card">
+      <div class="info-box">
+        aumento = salário × (percentual ÷ 100)<br>
+        novo salário = salário + aumento
+      </div>
+      <div class="field-group">
+        <label>Salário atual (R$)</label>
+        <input type="number" id="salario" placeholder="Ex: 2000" min="0" step="0.01" />
+      </div>
+      <div class="field-group">
+        <label>Percentual de reajuste (%)</label>
+        <input type="number" id="percentual" placeholder="Ex: 10" min="0" step="0.1" />
+      </div>
+      <button class="btn" onclick="calcular()">Calcular</button>
+      <div class="result" id="result">
+        <div class="result-line">salário atual → <span id="r-sal"></span></div>
+        <div class="result-line">valor do aumento → <span id="r-aum" class="yellow"></span></div>
+        <div class="result-line">novo salário → <span id="r-novo"></span></div>
+      </div>
+    </div>
+    <div class="back-link"><a href="../index.html">← voltar ao índice</a></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
